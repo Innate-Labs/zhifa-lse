@@ -44,6 +44,18 @@
 
 系统支持**原告与被告双视角切换**，帮助律师全面评估案件走向，是提升法律服务效率与专业度的有力助手。
 
+
+
+<br/>
+
+## 🎬 产品截图
+
+<div align="center">
+  <img src="./screenshots/home.png" alt="智法 · LSE 首页" width="100%" />
+  <br/>
+  <sub><b>AI 驱动的法律案情深度分析平台</b></sub>
+</div>
+
 <br/>
 
 ## 🪐 立即体验
