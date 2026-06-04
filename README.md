@@ -49,7 +49,7 @@
 ## 🎬 产品截图
 
 <div align="center">
-  <img src="./screenshots/home.png" alt="智法 · LSE 首页" width="100%" />
+  <img src="./screenshots/home.jpg" alt="智法 · LSE 首页" width="100%" />
   <br/>
   <sub><b>AI 驱动的法律案情深度分析平台</b></sub>
 </div>
